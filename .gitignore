@@ -1,0 +1,32 @@
+# Python/cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large artifacts not intended for the project page
+work_dirs/
+outputs/
+logs/
+wandb/
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
