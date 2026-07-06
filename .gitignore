@@ -25,8 +25,13 @@ wandb/
 *.bin
 *.pt
 *.pth
+!extern/semantic_seg_head/model_epoch.pth
 *.zip
 *.tar
 *.tar.gz
 *.7z
 *.rar
+
+# Keep the local base-model directory as a placeholder only.
+Qwen3-VL-4B-Instruct/*
+!Qwen3-VL-4B-Instruct/.gitkeep

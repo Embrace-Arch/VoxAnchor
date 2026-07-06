@@ -2,7 +2,7 @@
 
 Official repository for **VoxAnchor: Explicit Voxel Semantic Grounding for Spatial Understanding in Videos**.
 
-Code, model weights, and evaluation instructions will be released soon.
+This repository contains the public training and evaluation code for VoxAnchor. LoRA checkpoints and large model weights are not stored in Git and will be released separately.
 
 ## Motivation
 
@@ -18,7 +18,7 @@ VoxAnchor combines visual tokens, geometric features, and semantic grounding thr
 
 ## Release Plan
 
-- Training and evaluation code
-- Model weights
-- Environment setup
-- Data preparation and benchmark evaluation scripts
+- Training and evaluation code: released
+- Semantic fusion head checkpoint: included under `extern/semantic_seg_head/model_epoch.pth`
+- LoRA checkpoints: to be released separately
+- Full environment and data preparation notes: coming soon
